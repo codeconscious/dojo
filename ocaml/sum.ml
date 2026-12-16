@@ -9,6 +9,6 @@ let folded_sum xs =
   List.fold_left (+) 0 xs
 
 let () =
-  [1; 2; 3]
+  List.init 10 succ
   |> folded_sum
   |> Printf.printf "%d "
