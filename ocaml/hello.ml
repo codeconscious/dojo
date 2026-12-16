@@ -1,6 +1,6 @@
 let say_hi () = print_endline "Hello world!"
 
-type person = { first_name : string}
+type person = { first_name : string }
 
 let people = [
     { first_name = "JJ" };
@@ -10,8 +10,8 @@ let people = [
 
 let () =
     people
-    |> List.map (fun x -> String.lowercase_ascii x.first_name)
+    |> List.map (fun p -> String.lowercase_ascii p.first_name)
     |> List.sort String.compare
     |> List.rev
-    |> String.concat ","
+    |> String.concat ", "
     |> Printf.printf "%s"
