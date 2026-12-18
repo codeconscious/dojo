@@ -1,3 +1,5 @@
+(* open Base *)
+
 (* OCaml doesn't define these?! *)
 let ( >> ) f g x = g (f x)
 let ( << ) f g x = f (g x)
@@ -35,7 +37,7 @@ let () =
   |> String.concat ", "
   |> print_endline;;
 
-  has_no_g "hello" |> print_bool;;
+  print_bool @@ has_no_g "hello";;
   has_no_g "gello" |> print_bool;;
 
   print_endline @@ underscorize "howdy!"
